@@ -6,6 +6,11 @@ Route::get('/', function () {
     return view('welcome');
 });
 
+Route::get('/pilih', function () {
+    return view('pilih');
+});
+
+
 // Admin/Petugas
 Route::prefix('admin')
     ->middleware(['auth', 'admin'])
